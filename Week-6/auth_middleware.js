@@ -1,6 +1,6 @@
 const express = require("express");
 const jwt = require("jsonwebtoken");
-const JWT_SECRET = "muskiichuskiiiscutegudiya";
+const JWT_SECRET = process.env.JWT_SECRET;
 const app = express();
 
 app.use(express.json());
